@@ -9,21 +9,21 @@ The Book Exchange Analytics Dashboard transforms book-exchange data into meaning
 It provides an overview of:
 
 - 👥 User activity
-- 
+
 - 📚 Book listings
-- 
+
 - 🔄 Exchange requests
-- 
+
 - 📈 Monthly request trends
 
 - 📖 Popular book genres
 
 - 🌍 Request activity by location
-- 
+ 
 - 🏆 Most requested books
-- 
+ 
 - 👤 Most active users
-- 
+ 
 - ⏱️ Exchange completion performance
 
 ## 🏗️ Architecture
