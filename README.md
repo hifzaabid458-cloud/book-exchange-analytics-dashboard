@@ -29,15 +29,25 @@ It provides an overview of:
 ## 🏗️ Architecture
 
 CSV Dataset
+
     ↓
+    
 Python + Pandas
+
     ↓
+    
 Data Analysis & Validation
+
     ↓
+    
 FastAPI REST API
+
     ↓
+    
 Flutter Dashboard
+
     ↓
+    
 Interactive Charts & KPIs
 
 ## 📊 Dashboard Features
@@ -107,14 +117,18 @@ GET| "/api/books"| Book analytics
 ## 📁 Flutter Project Structure
 
 lib/
+
 ├── models/
 │   └── dashboard_data.dart
+
 │
 ├── screens/
 │   └── dashboard_screen.dart
+
 │
 ├── services/
 │   └── api_service.dart
+
 │
 └── main.dart
 
