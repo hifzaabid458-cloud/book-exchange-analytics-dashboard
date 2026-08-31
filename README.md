@@ -1,24 +1,32 @@
-📚 Book Exchange Analytics Dashboard
+# 📚 Book Exchange Analytics Dashboard
 
 A full-stack analytics dashboard built for a peer-to-peer book exchange platform. The project analyzes book listings, exchange requests, users, genres, locations, and exchange completion data through a Python/FastAPI backend and an interactive Flutter dashboard.
 
-🎯 Project Overview
+## 🎯 Project Overview
 
 The Book Exchange Analytics Dashboard transforms book-exchange data into meaningful visual insights.
 
 It provides an overview of:
 
 - 👥 User activity
+- 
 - 📚 Book listings
+- 
 - 🔄 Exchange requests
+- 
 - 📈 Monthly request trends
+
 - 📖 Popular book genres
+
 - 🌍 Request activity by location
+- 
 - 🏆 Most requested books
+- 
 - 👤 Most active users
+- 
 - ⏱️ Exchange completion performance
 
-🏗️ Architecture
+## 🏗️ Architecture
 
 CSV Dataset
     ↓
@@ -32,16 +40,16 @@ Flutter Dashboard
     ↓
 Interactive Charts & KPIs
 
-📊 Dashboard Features
+## 📊 Dashboard Features
 
-KPI Overview
+### KPI Overview
 
 - Total Users
 - Total Books
 - Total Exchange Requests
 - Completion Rate
 
-Analytics
+### Analytics
 
 - Monthly Exchange Requests
 - Books by Genre
@@ -52,44 +60,51 @@ Analytics
 - Average Completion Time
 - Completed Exchanges
 
-🛠️ Technologies Used
+## 🛠️ Technologies Used
 
-Data Analysis
+### Data Analysis
 
 - Python
 - Pandas
 - Jupyter Notebook
 
-Backend
+### Backend
 
 - FastAPI
 - Uvicorn
 - REST API
 
-Frontend
+### Frontend
 
 - Flutter
 - Dart
 - fl_chart
 
-Development Tools
+### Development Tools
 
 - Anaconda
 - Visual Studio Code
 - Git & GitHub
 
-🔌 API Endpoints
+## 🔌 API Endpoints
 
 Method| Endpoint| Purpose
+
 GET| "/"| API home
+
 GET| "/api/summary"| Dashboard summary
+
 GET| "/api/genres"| Genre analytics
+
 GET| "/api/locations"| Location analytics
+
 GET| "/api/monthly-trends"| Monthly request trends
+
 GET| "/api/requests"| Exchange request details
+
 GET| "/api/books"| Book analytics
 
-📁 Flutter Project Structure
+## 📁 Flutter Project Structure
 
 lib/
 ├── models/
@@ -103,7 +118,7 @@ lib/
 │
 └── main.dart
 
-▶️ Running the Project
+## ▶️ Running the Project
 
 1. Start the FastAPI backend
 
@@ -134,7 +149,7 @@ flutter run -d chrome
 
 The dashboard will open in Chrome.
 
-🧪 Data Validation
+## 🧪 Data Validation
 
 The dataset was validated before being connected to the dashboard.
 
@@ -148,7 +163,7 @@ All three validation checks returned:
 
 0 invalid records
 
-📈 Key Dataset Statistics
+## 📈 Key Dataset Statistics
 
 Total Users: 500
 Total Books: 1500
@@ -159,7 +174,7 @@ Average Completion Time: 6.25 days
 Most Listed Genre: Self-Help (410 books)
 Most Active City: Faisalabad
 
-💡 Project Highlights
+## 💡 Project Highlights
 
 This project demonstrates an end-to-end data analytics workflow:
 
@@ -167,7 +182,7 @@ Data → Analysis → API → Visualization
 
 The backend exposes processed analytical results through REST APIs, while the Flutter frontend consumes those APIs and presents the results through interactive charts and responsive dashboard components.
 
-🚀 Future Improvements
+## 🚀 Future Improvements
 
 Possible future enhancements include:
 
@@ -180,9 +195,9 @@ Possible future enhancements include:
 - Mobile-responsive improvements
 - Real-time analytics
 
-👩‍💻 Author
+## 👩‍💻 Author
 
-Hifza Abid
+### Hifza Abid
 
 Computer Science Student | Data Analytics & Flutter Development
 
